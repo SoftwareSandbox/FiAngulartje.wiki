@@ -1,5 +1,7 @@
 #Welcome to the FiAngulartje wiki!
 
+[Angular learnings](angular)
+
 [Grunt learnings](grunt)
 
 [Stubbing out the backend](stubbing)
