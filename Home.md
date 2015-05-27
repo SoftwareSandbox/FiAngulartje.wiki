@@ -9,5 +9,3 @@
 [Testing learnings](testing)
 
 [Faq](faq)
-
-bla
