@@ -1,6 +1,6 @@
 # FiAngulartje git workflow
 ## Setting up the repository
-First, you need to make sure you have a repository to work on. To do this, you need the fork the SoftwareSandbox repository. Go to [https://github.com/SoftwareSandbox/FiAngulartje](https://github.com/SoftwareSandbox/FiAngulartje) and click the ‘Fork’ button in the top right:  
+First, you need to make sure you have a repository to work on. To do this, you need to fork the SoftwareSandbox repository. Go to [https://github.com/SoftwareSandbox/FiAngulartje](https://github.com/SoftwareSandbox/FiAngulartje) and click the ‘Fork’ button in the top right:  
 ![fork button](http://i.imgur.com/fmXGpB5.png)
 
 Now, you should have a ‘FiAngulartje’ repository under your own name. This contains all the branches and commits that are in the SoftwareSandbox’s repository, but they are not hard linked. This means that changes to the SoftwareSandbox repository don’t have any impact on your own repository and vice versa.
