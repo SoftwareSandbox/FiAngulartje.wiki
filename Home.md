@@ -9,3 +9,5 @@
 [Testing learnings](testing)
 
 [Faq](faq)
+
+[Bower related](Bower)
