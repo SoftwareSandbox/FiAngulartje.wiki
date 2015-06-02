@@ -12,4 +12,4 @@
 
 [Bower related](Bower)
 
-[[FiAngularte git workflow|FiAngulartje git workflow]]
+[[FiAngulartje git workflow|FiAngulartje git workflow]]
