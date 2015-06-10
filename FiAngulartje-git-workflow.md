@@ -13,7 +13,7 @@ I’ll be using https in this document. Copy the correct url and go to the desir
 If you go into the FiAngulartje directory and run `git remote –v` you’ll see that there is a hard link to your github repository: 
 ![git remote](http://i.imgur.com/6nowqIj.png)
 
-We also need to add a link to the SoftwareSandbox repository to synchronize changes. First get the repository url the same way you got your own repository url. Next, add the remote using following command: `git remote add upstream https://github.com/SoftwareSandbox/FiAngulartje.git`. If you run git remote –v again you’ll see the new entry: 
+We also need to add a link to the SoftwareSandbox repository to synchronize changes. First get the repository url the same way you got your own repository url. Next, add the remote using following command: `git remote add upstream https://github.com/SoftwareSandbox/FiAngulartje.git`. If you run `git remote –v` again you’ll see the new entry: 
 ![git remote 2](http://i.imgur.com/uq9RvhY.png)
 
 Now, we’re ready to start working!
